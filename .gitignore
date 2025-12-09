@@ -1,0 +1,24 @@
+# --- 前端忽略项 (Vue) ---
+node_modules/
+dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.idea/
+.vscode/
+*.suo
+*.ntvs
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+
+# --- 后端忽略项 (Spring Boot) ---
+Springboot/target/
+Springboot/.mvn/wrapper/maven-wrapper.jar
+Springboot/**/hs_err_pid*
+Springboot/**/*.class
+Springboot/**/*.log
+Springboot/.idea/
+Springboot/*.iml
